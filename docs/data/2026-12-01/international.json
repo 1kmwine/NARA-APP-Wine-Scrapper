@@ -1,0 +1,325 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Decanter",
+      "title": "Decanter Beginner's Guide to Wine launches on Amazon",
+      "title_ko": "Decanter Beginner's Guide to Wine launches on Amazon",
+      "summary_ko": "With expert insights...",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Decanter",
+      "title": "Highlights from the Decanter Fine Wine Encounter London 2026: A two-day journey of fine wine",
+      "title_ko": "Highlights from the Decanter Fine Wine Encounter London 2026: A two-day journey of fine wine",
+      "summary_ko": "Photo highlights of an unforgettable two-day event...",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Decanter",
+      "title": "London welcomes wine lovers: Highlights from the Decanter Fine Wine Encounter 2026",
+      "title_ko": "London welcomes wine lovers: Highlights from the Decanter Fine Wine Encounter 2026",
+      "summary_ko": "Three bottles instead of four, lower shipping costs and an early-entry offer: here’s what’s new for producers at the world’s largest wine competition.",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "title_ko": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "summary_ko": "",
+      "url": "https://www.winespectator.com/articles/straight-talk-podcast-episode-36-andy-beckstoffer-top-10-wines-of-2026",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "10 Recipes to Pair With Our Top 10 Wines of 2026",
+      "title_ko": "10 Recipes to Pair With Our Top 10 Wines of 2026",
+      "summary_ko": "A favorite recipe from our archive, from smoked chicken wings to white truffle risotto, for each of this year’s Top 10 wines",
+      "url": "https://www.winespectator.com/articles/top-10-wines-2026-recipe-pairings",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Richard \"Brock\" Brockmeyer, Who Helped Find and Plant Dozens of West Coast Vineyards, Dies at 76",
+      "summary": "West Coast vineyard pioneer Richard 'Brock' Brockmeyer, who helped locate and plant dozens of vineyards, has passed away at the age of 76.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "SIMEI 2026: Global Winery Equipment Investment Feels the Squeeze, but Pockets of Demand Remain",
+      "summary": "Despite global winery equipment investments feeling financial pressure, specific areas of market demand continue to persist according to insights from SIMEI 2026.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "BBR launches Champagne Bollinger Bar",
+      "summary": "BBR has officially launched a new Champagne Bollinger Bar.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 11/29/26",
+      "summary": "필자가 웹에서 흥미롭게 읽은 한 주간의 와인 이야기들을 모아 소개하는 주간 뉴스레터입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "California’s Other Pinot",
+      "summary": "과거에는 단독으로 맛보기 드물었던 캘리포니아의 카베르네 프랑과 관련된 와인 이야기를 다룹니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "SONOMA STRONG",
+      "summary": "소노마 지역의 회복력과 매력적인 와인 문화를 조명하는 기사입니다.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Punch",
+      "title": "Midori Foam on a Cocktail From 1869?",
+      "summary": "Titusz’s modernized Wine Cup keeps its Victorian spirit while employing a few modern techniques.",
+      "url": "https://punchdrink.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Love Loire dry whites",
+      "summary": "An exploration of delightful dry white wines from the Loire region.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of service.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "Rosa Kruger has reshaped how South Africa recognizes and safeguards its viticultural inheritance as the guiding force behind the Old Vine Project.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "A Mighty Fortress Is Our God: A Tribute to Pierre Trimbach",
+      "summary": "Pierre Trimbach, who passed away in Alsace on January 31, 2026, is fondly remembered and commemorated through every glass of Trimbach wine.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Vinous Top 100 Wines of 2026",
+      "summary": "Vinous proudly announces the release of its highly anticipated Top 100 Wines of the year 2026.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Sekt: The Best Four-Letter Word",
+      "summary": "Fine wine enthusiasts looking for sparkling alternatives can explore an impressive array of Austrian and German Sekt, dominated by pure Chardonnays, Pinot Noirs, and low-dosage styles.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "The 25th annual Silicon Valley Bank report highlights early signs of recovery and key takeaways for a declining wine industry.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "SevenFifty Daily’s Most Popular Articles of 2025",
+      "summary": "The year’s most-read stories covered major industry issues like tariffs as well as educational deep dives into viticulture and wine aging.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "Discovering the diversity of wines in Spain’s Navarra and Somontano",
+      "summary": "스페인 나바라와 소몬타노 지역 와인의 다양성을 탐구하는 기사입니다.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "How Defined Wine has helped transform the English wine industry",
+      "summary": "디파인드 와인이 영국의 와인 산업을 변화시키는 데 어떻게 기여했는지 다룹니다.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces Georgia's top young winemakers who are honoring vinous history while introducing a modern philosophy.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging and slow-moving wine revolution taking place in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "Pickle beer to pistachio spritzes: Food flavours shake up drinks",
+      "summary": "Culinary influences and unexpected ingredient combinations are inspiring beverage innovation and challenging traditional conventions across beer, wine, and spirits.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Republic of Georgia",
+      "summary": "Jamal Rayyis explores the wine and culture of the Republic of Georgia in this November 15, 2024 article.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "A vin miraculeux from Fronton, in France’s Southwest",
+      "summary": "Joshua Greene highlights a miraculous wine from the Famille Arbeau growers in Fronton as the Wine of the Week.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Latest Releases from France’s Southwest",
+      "summary": "Joshua Greene reviews the latest wine releases from the Southwest region of France.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "The Duckhorn Portfolio appoints new chief operating officer",
+      "summary": "US-based premium wine company The Duckhorn Portfolio has announced several new executive leadership appointments, including a new chief operating officer.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Morandé Wine Group unveils new mid-strength cherry rosé-style wine",
+      "summary": "Chilean wine producer Morandé Wine Group has unveiled its latest innovation: a mid-strength cherry rosé-style wine for global markets, blending cherry wine with Sauvignon Blanc.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Maison Pommery and Henkell International end partnership discussions",
+      "summary": "Champagne producer Masion Pommery & Associés has ended its exclusive partnership discussions with sparkling wine group Henkell International.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "33% of Brazilian Food Service Businesses Surveyed Expect to Cut Hours or Days of Service",
+      "summary": "A survey reveals that one-third of Brazilian food service businesses anticipate reducing their operating hours or service days.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "More Than 11,000 South Korean Bar and Restaurant Owners Seek to Keep a Draft Beer Tax Break",
+      "summary": "Over 11,000 bar and restaurant owners in South Korea are petitioning to maintain the current tax break on draft beer.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "U.K. Beer Production Fell 12.8% in the Third Quarter",
+      "summary": "Official data shows that beer production in the United Kingdom dropped significantly by 12.8% during the third quarter.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV releases 2026 world wine production first estimates",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "We&#039;re hiring a Custodian",
+      "title_ko": "We&#039;re hiring a Custodian",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/were-hiring",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "China hosted the 47th OIV World Congress of Vine and Wine, marking a historic first for Asia",
+      "title_ko": "China hosted the 47th OIV World Congress of Vine and Wine, marking a historic first for Asia",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/china-hosted-47th-oiv-world-congress-vine-and-wine-marking-historic-first-asia",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "Burgundy Exports More Bottles but Earns Less, a...",
+      "summary": "부르디팽은 더 많은 병을 수출했음에도 불구하고 미국 매출 감소 등으로 인해 전체 수익은 하락했습니다.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "SVB State of the US Wine Industry",
+      "title": "2026 State of the Wine Industry Report",
+      "summary": "SVB의 2026년 미국 와인 산업 보고서는 시장 변화에 대응하는 와인 양조장들 사이에 뚜렷한 실적 격차가 발생하고 있음을 분석합니다.",
+      "url": "https://www.svb.com/trends-insights/reports/wine-report",
+      "date": ""
+    },
+    {
+      "source": "SVB State of the US Wine Industry",
+      "title": "State of the US Wine Industry 2026 Videocast",
+      "summary": "수요 감소 속에서 와인 산업의 회복력 있는 성장을 위한 핵심 시사점과 데이터를 비디오캐스트를 통해 제공합니다.",
+      "url": "https://www.svb.com/trends-insights/reports/wine-report",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Fine Wine Market Insights and Analysis",
+      "summary": "Liv-ex Market Intelligence provides timely, independent, and data-driven analysis of the fine wine market to help businesses navigate shifting demands and make informed commercial decisions.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "As Older Buyers Pull Back, Younger Consumer Trade Up to $50+ Wines",
+      "summary": "고령 소비자들이 지출을 줄이는 동안 젊은 소비자들은 50달러 이상의 고가 와인으로 소비를 전환하고 있다는 분석이다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "Wine Tastes Better To Some GLP-1 Users. Why?",
+      "summary": "일부 GLP-1 사용자들에게 와인 맛이 더 좋게 느껴지는 이유와 그 배경을 조명한다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "How One Winery Is Fighting an Industry Slump",
+      "summary": "업계의 침체 속에서 한 와이너리가 어떻게 위기를 극복하고 있는지 그 방법을 소개한다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
