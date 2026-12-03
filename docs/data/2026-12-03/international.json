@@ -1,0 +1,301 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Wine Spectator",
+      "title": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "title_ko": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "summary_ko": "",
+      "url": "https://www.winespectator.com/articles/straight-talk-podcast-episode-36-andy-beckstoffer-top-10-wines-of-2026",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "10 Recipes to Pair With Our Top 10 Wines of 2026",
+      "title_ko": "10 Recipes to Pair With Our Top 10 Wines of 2026",
+      "summary_ko": "A favorite recipe from our archive, from smoked chicken wings to white truffle risotto, for each of this year’s Top 10 wines",
+      "url": "https://www.winespectator.com/articles/top-10-wines-2026-recipe-pairings",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Wine and GLP-1s: What 128 Customers Told Me",
+      "summary": "An exploration of how GLP-1 weight loss medications are impacting wine consumption based on feedback from 128 customers.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Wine Enthusiast Launches National Restaurant Awards Redefining What Makes A Great Wine List",
+      "summary": "Wine Enthusiast has introduced a new set of national restaurant awards aimed at redefining excellence in wine lists.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Scheid Family Wines Ranks Among Fastest-Growing Domestic Wine Suppliers in Circana-Measured Channels",
+      "summary": "Scheid Family Wines has been recognized as one of the fastest-growing domestic wine suppliers according to Circana data.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Vega Sicilia launches first ever Spanish white wine",
+      "summary": "Vega Sicilia has marked a historic milestone by launching its very first Spanish white wine.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Chianti Classico earns exclusive right to Gran Selezione designation",
+      "summary": "Chianti Classico has successfully secured the exclusive right to use the Gran Selezione designation.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 11/29/26",
+      "summary": "필자가 웹에서 흥미롭게 읽은 와인 관련 소식들을 매주 모아서 소개하는 주간 뉴스레터입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "California’s Other Pinot",
+      "summary": "과거에는 캘리포니아에서 단독으로 맛보기 드물었던 카베르네 프랑 품종에 대한 이야기를 다룹니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "SONOMA STRONG",
+      "summary": "소노마 지역의 회복력과 와인 문화의 깊이를 조명하는 기사입니다.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Punch",
+      "title": "Midori Foam on a Cocktail From 1869?",
+      "summary": "Titusz's modernized Wine Cup keeps its Victorian spirit while employing a few modern techniques.",
+      "url": "https://punchdrink.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of contributions.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "As the guiding force behind the Old Vine Project, Rosa Kruger has reshaped how South Africa recognizes and safeguards its viticultural inheritance.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "A Mighty Fortress Is Our God: A Tribute to Pierre Trimbach",
+      "summary": "Following the passing of Pierre Trimbach in Alsace, he is remembered and commemorated through the enduring legacy of his wines.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Washington State: Beyond the Boom",
+      "summary": "Eric Guido examines how Washington State's fine wine landscape is being reshaped alongside the racy 2023 and elegant 2024 vintages.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Vinous Top 100 Wines of 2026",
+      "summary": "Antonio Galloni announces the highly anticipated release of the Vinous Top 100 Wines of 2026.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Cheers, Cirò: Exploring the History, Revolution, and Modern Era of Calabria's Cirò",
+      "summary": "Jim Clarke unpacks the history and more recent revolution of Cirò in Calabria, explaining why the region and its wines are evolving.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "The 25th annual Silicon Valley Bank report highlights early signs of recovery and key takeaways for a previously declining wine industry.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "SevenFifty Daily’s Most Popular Articles of 2025",
+      "summary": "The year's most-read stories covered major industry challenges like tariffs alongside educational deep dives into viticulture and wine aging.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "How Defined Wine has helped transform the English wine industry",
+      "summary": "This article explores how Defined Wine has played a significant role in transforming the English wine industry.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "So why has Spanish disruptor Vintae bought a Rioja dinosaur?",
+      "summary": "An analysis into the motivations behind the Spanish wine disruptor Vintae's acquisition of a traditional Rioja winery.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces Georgia's top young winemakers who are honoring vinous history while introducing modern philosophies.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging and unique slow wine movement happening in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "Pickle beer to pistachio spritzes: Food flavours shake up drinks",
+      "summary": "Culinary influences and unexpected ingredient combinations are inspiring beverage innovation and challenging traditional conventions across beer, wine, and spirits.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "GEORGIA",
+      "summary": "Jamal Rayyis explores the wine and culture of the Republic of Georgia in this November 2024 article.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "WINE OF THE WEEK",
+      "summary": "Joshua Greene highlights a miraculous wine from Fronton located in France's Southwest.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "SOUTHWEST FRANCE",
+      "summary": "Joshua Greene reviews the latest wine releases from France's Southwest region.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Morandé Wine Group unveils new mid-strength cherry rosé-style wine",
+      "summary": "Chilean wine producer Morandé Wine Group has launched a mid-strength cherry rosé-style wine blending cherry wine with Sauvignon Blanc for global markets.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Maison Pommery and Henkell International end partnership discussions",
+      "summary": "Champagne producer Maison Pommery & Associés has officially ended its exclusive partnership discussions with sparkling wine group Henkell International.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Chile’s Bottled Wine Export Revenue Fell 5.7% Through October",
+      "summary": "Chile's bottled wine export revenue experienced a 5.7% decline through October.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Norway’s Alcohol Sales Fell 3.2% in the Third Quarter",
+      "summary": "Norway recorded a 3.2% decrease in overall alcohol sales during the third quarter.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Norway’s Beer Sales Fall 2.1% in the Third Quarter",
+      "summary": "Beer sales in Norway dropped by 2.1% in the third quarter of the year.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "World Vine and Wine Day 2026",
+      "title_ko": "World Vine and Wine Day 2026",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV releases 2026 world wine production first estimates",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "We&#039;re hiring a Custodian",
+      "title_ko": "We&#039;re hiring a Custodian",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/were-hiring",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "Burgundy Exports More Bottles but Earns Less, a...",
+      "summary": "부르고뉴는 더 많은 와인 병을 수출했음에도 불구하고 미국 시장의 부진 등으로 인해 전체 매출은 감소했습니다.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Automation and Market Intelligence in the Fine Wine Industry",
+      "summary": "The fine wine industry is navigating seismic shifts and trade tensions in 2025, making timely and unbiased data essential for business recovery.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "How Market Intelligence Helps Fine Wine Businesses",
+      "summary": "Accessing real-time market dynamics enables fine wine businesses to spot emerging trends early, optimize commercial performance, and empower their teams with reliable data.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "As Older Buyers Pull Back, Younger Consumer Trade Up to $50+ Wines",
+      "summary": "고령 소비자들이 구매를 줄이는 동안 젊은 소비자들이 50달러 이상의 고가 와인으로 소비를 늘리고 있다는 내용이다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "Wine Tastes Better To Some GLP-1 Users. Why?",
+      "summary": "일부 GLP-1 사용자들에게 와인이 더 맛있게 느껴지는 이유를 탐구하는 기사이다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "How One Winery Is Fighting an Industry Slump",
+      "summary": "한 와이너리가 업계의 침체에 맞서 어떻게 대응하고 있는지 다루고 있다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
