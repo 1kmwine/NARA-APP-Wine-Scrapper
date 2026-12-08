@@ -1,0 +1,285 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Wine Business",
+      "title": "Former St. Helena Photographer Who Took iconic Windows XP Photo Dies at 84",
+      "summary": "The Napa Register reports the passing of the former St. Helena photographer famous for capturing the iconic Windows XP image.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Trends forecast: Nyetimber predicts continued sparkling rosé category growth",
+      "summary": "Nyetimber forecasts ongoing expansion and popularity for the sparkling rosé category.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 11/29/26",
+      "summary": "필자가 한 주 동안 웹에서 발견한 흥미로운 와인 관련 이야기들을 모아 소개하는 주간 뉴스레터입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 11/22/26",
+      "summary": "11월 22주 차를 맞아 인터넷상에서 주목할 만한 와인 소식들을 엄선하여 전달하는 주간 모음입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 11/16/26",
+      "summary": "11월 16주 차 동안 웹상에서 화제가 되었던 다양한 와인 관련 기사와 이야기들을 정리한 주간 요약입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "ROERO WINES: EXCELLENT, APPROACHABLE WHITE AND RED WINES FROM A REGION IN PIEMONTE, ITALY",
+      "summary": "This feature explores the excellent and approachable white and red wines produced in the Roero region of Piemonte, Italy.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "DAOU FOR THE HOLIDAYS…INTO THE NEW YEAR AND BEYOND",
+      "summary": "A look at enjoying Daou wines throughout the holidays, into the new year, and beyond.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of contributions.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "As the guiding force behind the Old Vine Project, Rosa Kruger has reshaped how South Africa recognizes and safeguards its viticultural inheritance.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "A Mighty Fortress Is Our God: A Tribute to Pierre Trimbach",
+      "summary": "Following his death in Alsace on January 31, 2026, Pierre Trimbach is remembered and commemorated with every glass of Trimbach wine.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Chile’s Long Coast: An Identity of Its Own",
+      "summary": "Chile's Pacific coast produces remarkable Syrah and Pinot Noir characterized by cool temperatures, distinctive soils, silky textures, and vibrant acidity.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Washington State: Beyond the Boom",
+      "summary": "Washington State's fine wine landscape is being reshaped following a decade of growth and economic contraction, highlighted by the racy 2023s and elegant 2024s.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Italianity: What Makes Italian Wine Italian?",
+      "summary": "Jessica Dupuy and Master of Wine Andrea Lonardi consider the essence of Italian wine in excerpted essays from their new book, 'Italianity'.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Cheers, Cirò: Exploring the History, Revolution, and Modern Era of Calabria's Cirò",
+      "summary": "Jim Clarke unpacks the history and recent revolution of Cirò in Calabria, explaining the significance of the region and its wines.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "The 25th annual Silicon Valley Bank report highlights 'green shoots' as the first signs of recovery for a previously declining wine industry.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "SevenFifty Daily’s Most Popular Articles of 2025",
+      "summary": "The year's most-read stories focused on major industry issues like tariffs as well as educational deep dives into viticulture and wine aging.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "How Champagne Palmer gave 2018 Grands Terroirs a grand unveiling",
+      "summary": "Champagne Palmer grandly unveiled its 2018 Grands Terroirs to the public and wine community.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "How World Bulk Wine Exhibition set the wine trading rules for 2027",
+      "summary": "The World Bulk Wine Exhibition established key wine trading rules and directions looking ahead to 2027.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces Georgia's top young winemakers who are honoring vinous history while introducing modern philosophies.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging and unique slow wine movement happening in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "New beverage launches: Luxury Champagne to functional energy",
+      "summary": "Recent beverage launches highlight how brands are targeting indulgence, flavour discovery, and changing consumer occasions from luxury Champagne to functional energy.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "Pickle beer to pistachio spritzes: Food flavours shake up drinks",
+      "summary": "Culinary influences and unexpected ingredient combinations are inspiring beverage innovation and challenging traditional conventions across beer, wine, and spirits.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Republic of Georgia",
+      "summary": "Jamal Rayyis explores the wines and culture of the Republic of Georgia in this November 15, 2024 article.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "A vin miraculeux from Fronton, in France’s Southwest",
+      "summary": "Joshua Greene reviews a miraculous wine from Fronton as the Wine of the Week on November 3, 2024.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Latest Releases from France’s Southwest",
+      "summary": "Joshua Greene presents an overview of the latest wine releases from France's Southwest region published on October 7, 2024.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Morandé Wine Group unveils new mid-strength cherry rosé-style wine",
+      "summary": "Chilean wine producer Morandé Wine Group has launched a mid-strength cherry rosé-style wine blending cherry wine with Sauvignon Blanc.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Maison Pommery and Henkell International end partnership discussions",
+      "summary": "Champagne producer Maison Pommery & Associés has ended its exclusive partnership discussions with sparkling wine group Henkell International.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "69% of European Restaurant Operators Surveyed Cite Food and Drink Costs as a Concern",
+      "summary": "A recent survey reveals that 69% of European restaurant operators are concerned about rising food and drink costs.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Employment in Canada’s Accommodation and Food Services Sector Rose by 5,900 in November",
+      "summary": "Canada's accommodation and food services sector experienced an increase of 5,900 jobs in November.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Scotland Proposes Raising Property Tax Relief From 40% to 60% for Some Pubs, Nightclubs and Music Venues",
+      "summary": "Scotland has proposed increasing property tax relief from 40% to 60% to support local pubs, nightclubs, and music venues.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "World Vine and Wine Day 2026",
+      "title_ko": "World Vine and Wine Day 2026",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV releases 2026 world wine production first estimates",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "We&#039;re hiring a Custodian",
+      "title_ko": "We&#039;re hiring a Custodian",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/were-hiring",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "Burgundy Exports More Bottles but Earns Less, a...",
+      "summary": "부르고뉴는 수출 병 수가 증가했음에도 불구하고 미국 시장의 부진 등으로 인해 전체 수익은 감소했습니다.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Automation",
+      "summary": "The fine wine industry is navigating seismic shifts, including changing global consumption and trade tensions, making timely and unbiased intelligence essential for protecting margins.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "How Market Intelligence Helps Fine Wine Businesses",
+      "summary": "The insights enable fine wine businesses to understand market dynamics, spot emerging trends early, optimize commercial performance, and empower their teams with reliable data.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "As Older Buyers Pull Back, Younger Consumer Trade Up to $50+ Wines",
+      "summary": "Older buyers are reducing their purchases while younger consumers are increasingly trading up to purchase wines priced at $50 and above.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "Wine Tastes Better To Some GLP-1 Users. Why?",
+      "summary": "An exploration into why certain GLP-1 users experience enhanced taste when drinking wine.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "How One Winery Is Fighting an Industry Slump",
+      "summary": "A look at the strategies one specific winery is employing to navigate and combat the current industry-wide slump.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
