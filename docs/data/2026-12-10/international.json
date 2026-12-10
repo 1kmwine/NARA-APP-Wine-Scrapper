@@ -1,0 +1,316 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Wine Spectator",
+      "title": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "title_ko": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "summary_ko": "",
+      "url": "https://www.winespectator.com/articles/straight-talk-podcast-episode-36-andy-beckstoffer-top-10-wines-of-2026",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "What’s the best way to send wine as a gift?",
+      "title_ko": "What’s the best way to send wine as a gift?",
+      "summary_ko": "I just found out that I can’t ship a bottle through the post office.",
+      "url": "https://www.winespectator.com/articles/best-way-to-send-wine-gift-shipping-across-state-lines",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "The Ultimate Guide to Gifting Wine",
+      "title_ko": "The Ultimate Guide to Gifting Wine",
+      "summary_ko": "Don’t just grab a bottle with a pretty label or hefty price tag",
+      "url": "https://www.winespectator.com/articles/how-to-give-wine-as-a-gift",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "New California Law Enables Wineries to Engage Directly in Consumer Sensory Research",
+      "summary": "A new California law now allows wineries to directly conduct and engage in consumer sensory research.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Napa County Supervisors Fine-tune Winery Regulations",
+      "summary": "Napa County supervisors are working on fine-tuning local winery regulations.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Preserving Opened wine: Data Shows Only Devices That Work Use Inert Gas to Expel the Wine",
+      "summary": "Data indicates that the only effective devices for preserving opened wine are those using inert gas to expel the wine.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Wine Society debuts new wine discovery AI chatbot",
+      "summary": "The Wine Society has launched a new artificial intelligence chatbot designed to help customers discover and explore new wines.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Ocado sales data shows continued growth for crémant",
+      "summary": "Recent sales data from Ocado highlights ongoing market growth for crémant sparkling wines.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Robb Report",
+      "title": "Buffalo Trace Sister Distillery A. Smith Bowman Just Released a New Sherry Cask-Finished Whiskey",
+      "summary": "A. Smith Bowman has released a new whiskey finished in sherry casks.",
+      "url": "https://www.robbreport.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 12/6/26",
+      "summary": "저자가 웹상에서 흥미롭게 읽은 와인 관련 소식을 매주 모아서 소개하는 글입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 11/29/26",
+      "summary": "한 주간 인터넷에서 주목할 만했던 다양한 와인 이야기들을 모아 전달하는 주간 뉴스레터입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Sampling Wine and History at a Medieval Estate in Tuscany: Castello di Meleto",
+      "summary": "This article explores a historic medieval estate in Tuscany where visitors can experience both rich history and local wine tasting.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "SOUL OF A LION",
+      "summary": "A heartfelt feature honoring family, fathers, and the journey of Daniel and Georges Daou in establishing a world-class winery in Paso Robles.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Uruguayan wines on the radar",
+      "summary": "A selection of great wines, up-and-coming producers and good value from Uruguay.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of contributions.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "As the guiding force behind the Old Vine Project, Rosa Kruger has reshaped how South Africa recognizes and safeguards its viticultural inheritance.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "A Mighty Fortress Is Our God: A Tribute to Pierre Trimbach",
+      "summary": "Following the passing of Pierre Trimbach in Alsace, he is remembered and commemorated through the legacy of his wines.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Raising the Bar: The 2026 Italian Sparkling Wine Report",
+      "summary": "Italian sparkling wines have reached new heights in quality, driven by exciting new producers and elevated standards across established estates.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Chile’s Long Coast: An Identity of Its Own",
+      "summary": "Chile's cool Pacific coast is producing striking Syrah and Pinot Noir wines defined by silky textures, vibrant acidity, and remarkable aging potential.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Castello di Ama: La Casuccia 1990-2022",
+      "summary": "Castello di Ama presented a stunning vertical tasting of La Casuccia spanning from 1990 to 2022 instead of releasing their top 2023 wines.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Italianity: What Makes Italian Wine Italian?",
+      "summary": "Jessica Dupuy and Master of Wine Andrea Lonardi consider what makes Italian wine unique in excerpted essays from their new book, 'Italianity'.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "The 25th annual Silicon Valley Bank report highlights early signs of recovery for a previously declining wine industry.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "SevenFifty Daily’s Most Popular Articles of 2025",
+      "summary": "The year's most-read stories focused on major industry issues like tariffs as well as educational deep dives into viticulture and wine aging.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "How Champagne Palmer gave 2018 Grands Terroirs a grand unveiling",
+      "summary": "Champagne Palmer has grandly unveiled its 2018 Grands Terroirs with a special tasting event.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "Nino Negri and its unique mountain Nebbiolos from Valtellina DOCG",
+      "summary": "An exploration of Nino Negri and its distinctive mountain Nebbiolo wines produced in Valtellina DOCG.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "On the road: The Basque Country and the rise of Txakoli wines",
+      "summary": "A journey through the Basque Country highlighting the impressive rise and popularity of Txakoli wines.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces Georgia's top young winemakers who are honoring vinous history while introducing a modern philosophy on wine.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging slow wine revolution taking place in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "Why Christmas is becoming the biggest occasion for 0% sparkling wine",
+      "summary": "Christmas has turned into the key sales season for alcohol-free sparkling wine as shoppers increasingly favor festive, celebratory brands.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "New beverage launches: Luxury Champagne to functional energy",
+      "summary": "Recent beverage releases from luxury Champagne to functional energy highlight how brands are targeting indulgence, flavor discovery, and evolving consumer occasions.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Republic of Georgia",
+      "summary": "Jamal Rayyis explores the wine culture and offerings of the Republic of Georgia in this November 15, 2024 article.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "A vin miraculeux from Fronton, in France’s Southwest",
+      "summary": "Joshua Greene highlights a miraculous wine from the Famille Arbeau growers in Fronton, France.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Latest Releases from France’s Southwest",
+      "summary": "Joshua Greene reviews the latest wine releases from the Southwest region of France.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Morandé Wine Group unveils new mid-strength cherry rosé-style wine",
+      "summary": "Morandé Wine Group has introduced a mid-strength cherry rosé-style wine for global markets, blending cherry wine with Sauvignon Blanc.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Maison Pommery and Henkell International end partnership discussions",
+      "summary": "Champagne producer Maison Pommery & Associés has called off its exclusive partnership discussions with sparkling wine group Henkell International.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "World Vine and Wine Day 2026",
+      "title_ko": "World Vine and Wine Day 2026",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV releases 2026 world wine production first estimates",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "We&#039;re hiring a Custodian",
+      "title_ko": "We&#039;re hiring a Custodian",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/were-hiring",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "Burgundy Exports More Bottles but Earns Less, a...",
+      "summary": "부르고뉴는 더 많은 병을 수출했음에도 미국 시장의 부진 등으로 인해 전체 매출은 감소했습니다.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Fine Wine Market Insights and Analysis",
+      "summary": "Liv-ex Market Intelligence provides timely, unbiased, and data-driven analysis of the fine wine market to help businesses navigate shifting demands and make informed commercial decisions.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "As Older Buyers Pull Back, Younger Consumer Trade Up to $50+ Wines",
+      "summary": "Older buyers are reducing their purchases while younger consumers are increasingly trading up to premium wines priced at $50 and above.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "Wine Tastes Better To Some GLP-1 Users. Why?",
+      "summary": "An exploration into why certain users of GLP-1 medications report that wine tastes better to them.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "How One Winery Is Fighting an Industry Slump",
+      "summary": "A look at the specific strategies and methods one winery is using to combat the current industry-wide slump.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
