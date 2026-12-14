@@ -1,0 +1,295 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Decanter",
+      "title": "Decanter photography competition 2026 winners revealed",
+      "title_ko": "2026년 디캔터 사진 대회 우승자 공개",
+      "summary_ko": "우승자와 준우승자 보기...",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Decanter",
+      "title": "Decanter magazine December 2026 issue: See what's inside",
+      "title_ko": "디캔터 매거진 2026년 12월호: 내용 보기",
+      "summary_ko": "전문가의 통찰력을 바탕으로...",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Decanter",
+      "title": "Decanter Beginner's Guide to Wine launches on Amazon",
+      "title_ko": "디캔터 초보자를 위한 와인 가이드 아마존에서 출시",
+      "summary_ko": "DFWE 런던 2026 하이라이트",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "McPrice Myers Wines Names Billy Grant Chief Commercial Officer",
+      "summary": "McPrice Myers Wines has announced the appointment of Billy Grant as their new Chief Commercial Officer.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Top somm Miguel Crunia starts import business",
+      "summary": "Leading sommelier Miguel Crunia has launched his own wine import business.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Wine Cap: ‘Fine wine market stopped falling in 2026’",
+      "summary": "According to Wine Cap, the decline in the fine wine market has finally halted in 2026.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Côtes du Rhône Villages approves further named-villages whites",
+      "summary": "Côtes du Rhône Villages has officially approved additional white wine designations for named villages.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Vinography Unboxed: Week of 12/6/26",
+      "summary": "This is a weekly review and exploration of various wine samples recently delivered to the author's doorstep.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "The Best of Martinborough Pinot Noir: Tasting the 2024 Wairarapa Selection",
+      "summary": "An exploration and tasting of the 2024 Wairarapa selection showcasing the finest Pinot Noir from New Zealand's Martinborough region.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Why You Should Know More About California’s Wente Vineyards",
+      "summary": "1883년부터 포도를 재배하고 와인을 만들어온 Wente 가족 와이너리는 캘리포니아 유명 샤르도네 포도나무의 75%를 탄생시킨 유서 깊은 곳이다.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Sampling Wine and History at /a Medieval Estate in Tuscany: Castello di Meleto",
+      "summary": "1256년에 지어진 토스카나의 중세 성(Castello di Meleto)에서 와인과 역사를 함께 경험하는 특별한 여정을 소개한다.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Wines for the 2026 festivities - whites, pinks and oranges",
+      "summary": "Jancis Robinson shares a curated selection of white, pink, and orange wines ideal for upcoming 2026 festivities.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Burgundy 2025 – an overview",
+      "summary": "An insightful overview detailing the latest insights and conditions regarding Burgundy 2025.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of service.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "Rosa Kruger has reshaped how South Africa recognizes and safeguards its viticultural inheritance as the guiding force behind the Old Vine Project.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Napa Valley 2024 & 2025: Sign o' the Times",
+      "summary": "Antonio Galloni explores a Napa Valley undergoing profound change amidst industry challenges through memorable tastings of 2024 and 2025 wines.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Raising the Bar: The 2026 Italian Sparkling Wine Report",
+      "summary": "Eric Guido reports that Italian sparkling wines have reached unprecedented levels of quality with new producers and elevated standards across the country.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Chile’s Long Coast: An Identity of Its Own",
+      "summary": "Joaquín Hidalgo examines how Chile's cool Pacific coast produces distinctive Syrah and Pinot Noir wines with silky textures, vibrant acidity, and great aging potential.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Italianity: What Makes Italian Wine Italian?",
+      "summary": "Jessica Dupuy and Master of Wine Andrea Lonardi consider the essence of Italian wine in excerpted essays from their new book, \"Italianity.\"",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Cheers, Cirò: Exploring the History, Revolution, and Modern Era of Calabria's Cirò",
+      "summary": "Jim Clarke unpacks the history and recent revolution of Cirò in Calabria, explaining the evolution of the region and its wines.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "The 25th annual Silicon Valley Bank report highlights early signs of recovery and key takeaways for a declining wine industry.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "SevenFifty Daily’s Most Popular Articles of 2025",
+      "summary": "The most-read stories of the year focused on major industry issues like tariffs and deep educational dives into viticulture and wine aging.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces Georgia's top young winemakers who are honoring vinous history while introducing modern philosophies.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging and unique slow wine movement happening in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Republic of Georgia",
+      "summary": "Jamal Rayyis explores the wines and culture of the Republic of Georgia in this November 2024 article.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "A vin miraculeux from Fronton, in France’s Southwest",
+      "summary": "Joshua Greene highlights a miraculous wine from Fronton in France's Southwest as the Wine of the Week.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Latest Releases from France’s Southwest",
+      "summary": "Joshua Greene reviews the latest wine releases originating from France's Southwest region.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Morandé Wine Group unveils new mid-strength cherry rosé-style wine",
+      "summary": "Morandé Wine Group has introduced a new mid-strength cherry rosé-style wine blending cherry wine with Sauvignon Blanc for global markets.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Maison Pommery and Henkell International end partnership discussions",
+      "summary": "Champagne producer Maison Pommery & Associés has called off its exclusive partnership discussions with sparkling wine group Henkell International.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Spain’s Hospitality Industry Is Expected to Add About 250,000 Holiday Contracts",
+      "summary": "Spain's hospitality sector is projected to generate approximately 250,000 employment contracts during the holiday season.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Work Christmas Parties Could Add £450 Million to U.K. Hospitality Revenue",
+      "summary": "Corporate Christmas celebrations are anticipated to inject £450 million into the United Kingdom's hospitality revenue.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "China’s Imports of Chilean Wine Fell 44.2% by Volume in the First Nine Months of 2026",
+      "summary": "During the first nine months of 2026, China experienced a 44.2% volume decrease in its imports of Chilean wine.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "World Vine and Wine Day 2026",
+      "title_ko": "2026년 세계 포도나무와 와인의 날",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV, 2026년 세계 와인 생산량 최초 추정 발표",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "We&#039;re hiring a Custodian",
+      "title_ko": "관리인을 채용합니다",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/were-hiring",
+      "date": ""
+    },
+    {
+      "source": "IWSR Insight",
+      "title": "Sparkling wine stands firm amid UK market challenges",
+      "summary": "As overall wine consumption continues to decline in the UK, sparkling wine is holding up better than expected.",
+      "url": "https://www.theiwsr.com/insight/",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Fine Wine Market Insights and Analysis",
+      "summary": "Liv-ex Market Intelligence provides timely, independent, and data-driven analysis of the fine wine market to help businesses navigate shifting demands and make informed commercial decisions.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "As Older Buyers Pull Back, Younger Consumer Trade Up to $50+ Wines",
+      "summary": "Older buyers are reducing their purchases while younger consumers are increasingly trading up to premium wines priced at $50 and above.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "Wine Tastes Better To Some GLP-1 Users. Why?",
+      "summary": "An exploration into why certain users of GLP-1 medications report that wine tastes better to them.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "How One Winery Is Fighting an Industry Slump",
+      "summary": "A look at the strategies one specific winery is employing to combat the current industry-wide sales slump.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
