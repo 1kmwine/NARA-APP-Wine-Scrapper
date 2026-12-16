@@ -1,0 +1,281 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Wine Spectator",
+      "title": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "title_ko": "Straight Talk 에피소드 36: Andy Beckstoffer와 Wine Spectator가 선정한 2026년 상위 10대 와인",
+      "summary_ko": "",
+      "url": "https://www.winespectator.com/articles/straight-talk-podcast-episode-36-andy-beckstoffer-top-10-wines-of-2026",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "What’s the Best Way to Send Wine as a Gift?",
+      "title_ko": "와인을 선물로 보내는 가장 좋은 방법은 무엇인가요?",
+      "summary_ko": "Vinny 박사가 사랑하는 사람에게 와인을 배송하는 팁을 공유합니다.",
+      "url": "https://www.winespectator.com/articles/best-way-to-send-wine-gift-shipping-across-state-lines",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "The Ultimate Guide to Gifting Wine",
+      "title_ko": "와인 선물을 위한 최고의 가이드",
+      "summary_ko": "예쁜 라벨이나 비싼 가격표가 붙은 병만 챙기지 마세요. 받는 사람과 상황에 맞는 와인을 선택하는 방법은 다음과 같습니다.",
+      "url": "https://www.winespectator.com/articles/how-to-give-wine-as-a-gift",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Sustainable Wine Roundtable marks 3 years of Bottle Weight Accord",
+      "summary": "Sustainable Wine Roundtable celebrates its third anniversary of the Bottle Weight Accord focusing on reducing industry packaging weight.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "U.S. Wine Exports: Lost Ground, Untapped Potential",
+      "summary": "American Ag Credit and Chris Bitter examine the ground lost by U.S. wine exports and the untapped potential remaining in global markets.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Naked Wines: Revenue drops 16% though margins improve",
+      "summary": "Naked Wines reported a 16% decrease in revenue, although the company managed to show improvements in its profit margins.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 12/13/26",
+      "summary": "필자가 한 주 동안 웹에서 발견한 흥미로운 와인 관련 소식들을 모아서 소개하는 주간 뉴스레터입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Festive gifts 2026 – wine books",
+      "summary": "여행가, 사이클리스트, 역사 애호가 등을 위한 다양한 와인 서적과 그에 어울리는 와인을 추천합니다.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Smart 2024 bordeaux assessed",
+      "summary": "2024년 빈티지 보르도 와인에 대한 전문가의 평가와 분석을 다룹니다.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of contributions.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "As the guiding force behind the Old Vine Project, Rosa Kruger has reshaped how South Africa recognizes and safeguards its viticultural inheritance.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "A Mighty Fortress Is Our God: A Tribute to Pierre Trimbach",
+      "summary": "Following his passing in Alsace on January 31, 2026, the wine community commemorates Pierre Trimbach and his enduring legacy.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Italianity: What Makes Italian Wine Italian?",
+      "summary": "Jessica Dupuy and Master of Wine Andrea Lonardi consider what makes Italian wine unique in excerpted essays from their new book.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "실리콘밸리은행의 제25차 연례 보고서에 따르면, 침체된 와인 산업에 회복의 첫 신호가 나타나고 있습니다.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "How China is ignoring conventions & rebuilding wine on its own terms",
+      "summary": "This article explores how China is breaking away from traditional wine conventions to rebuild its wine industry on its own unique terms.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces Georgia's top young winemakers who are honoring vinous history while introducing a modern philosophy.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging slow wine movement taking place in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Global Drinks Intel",
+      "title": "Global Drinks Intel Review of the Year – The best wine category analysis of 2026",
+      "summary": "2026년 한 해 동안 가장 많이 읽힌 와인 카테고리 분석 기사들을 조명합니다.",
+      "url": "https://drinks-intel.com/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "BuzzBallz and MOTH lead 17% surge in cocktail sales as beer and wine decline",
+      "summary": "Strong ready-to-drink cocktail sales are driving growth and highlighting a bright spot for producers amid falling sales in traditional alcohol categories.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "Why Christmas is becoming the biggest occasion for 0% sparkling wine",
+      "summary": "Christmas has become the key sales season for alcohol-free sparkling wine as shoppers increasingly favour festive and celebratory brands.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "GEORGIA",
+      "summary": "Jamal Rayyis explores the wine and culture of the Republic of Georgia in this November 2024 article.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "WINE OF THE WEEK",
+      "summary": "Joshua Greene highlights a vin miraculeux from Fronton in France's Southwest.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "SOUTHWEST FRANCE",
+      "summary": "Joshua Greene presents the latest wine releases from France's Southwest region.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Morandé Wine Group unveils new mid-strength cherry rosé-style wine",
+      "summary": "Chilean wine producer Morandé Wine Group has launched a mid-strength cherry rosé-style wine that blends cherry wine with Sauvignon Blanc.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Maison Pommery and Henkell International end partnership discussions",
+      "summary": "Champagne producer Maison Pommery & Associés has concluded its exclusive partnership discussions with sparkling wine group Henkell International.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "The Share of U.S. Consumers Who Dined In Fell to 50% in the Fourth Quarter, a Survey Finds",
+      "summary": "A recent survey indicates that the proportion of U.S. consumers dining in dropped to 50% during the fourth quarter.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "U.S. Craft Beer Volume Fell 4.7% at Major Retailers in the Four Weeks Through Thanksgiving",
+      "summary": "Major retailers experienced a 4.7% decrease in U.S. craft beer sales volume in the four weeks leading up to Thanksgiving.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Colombia’s Lower House Weighs Delaying a Proposed Beer Tax Until May 2027",
+      "summary": "The lower house in Colombia is currently considering a postponement of the proposed beer tax implementation until May 2027.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "World Vine and Wine Day 2026",
+      "title_ko": "2026년 세계 포도 및 와인의 날",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV, 2026년 세계 와인 생산량 최초 추정치 발표",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "We&#039;re hiring a Custodian",
+      "title_ko": "관리인을 채용하고 있습니다",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/were-hiring",
+      "date": ""
+    },
+    {
+      "source": "IWSR Insight",
+      "title": "Sparkling wine stands firm amid UK market challenges",
+      "summary": "As overall wine consumption continues to decline in the UK, sparkling wine is holding up better than expected.",
+      "url": "https://www.theiwsr.com/insight/",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "Burgundy Exports More Bottles but Earns Less, a...",
+      "summary": "부르곤뉴는 8월까지의 12개월 동안 더 많은 와인 병을 수출했으나 미국 매출의 급감으로 인해 전체 수익은 감소했습니다.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Fine Wine Market Insights and Analysis That You Can Trust",
+      "summary": "Liv-ex Market Intelligence provides reliable, data-driven analysis of the fine wine market to help businesses make informed commercial decisions.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Automation",
+      "summary": "The fine wine industry has faced seismic shifts, requiring businesses to rely on timely and unbiased intelligence rather than intuition alone.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Wine Institute",
+      "title": "Press Room",
+      "summary": "Wine Institute's press room featuring the latest press releases and updates for media.",
+      "url": "https://wineinstitute.org/news/press-room/",
+      "date": ""
+    },
+    {
+      "source": "Wine Institute",
+      "title": "Statistics",
+      "summary": "Provides current and historic data on California wine production, sales, and consumption.",
+      "url": "https://wineinstitute.org/news/press-room/",
+      "date": ""
+    },
+    {
+      "source": "Wine Institute",
+      "title": "Exports",
+      "summary": "Delivers the latest news and updates regarding California wine exports.",
+      "url": "https://wineinstitute.org/news/press-room/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
