@@ -1,0 +1,358 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Wine Spectator",
+      "title": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "title_ko": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "summary_ko": "",
+      "url": "https://www.winespectator.com/articles/straight-talk-podcast-episode-36-andy-beckstoffer-top-10-wines-of-2026",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "What’s the Best Way to Send Wine as a Gift?",
+      "title_ko": "What’s the Best Way to Send Wine as a Gift?",
+      "summary_ko": "Dr. Vinny shares their tips for shipping wine to your loved ones",
+      "url": "https://www.winespectator.com/articles/best-way-to-send-wine-gift-shipping-across-state-lines",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "The Ultimate Guide to Gifting Wine",
+      "title_ko": "The Ultimate Guide to Gifting Wine",
+      "summary_ko": "Don’t just grab a bottle with a pretty label or hefty price tag—here’s how to choose a wine that fits the recipient and occasion",
+      "url": "https://www.winespectator.com/articles/how-to-give-wine-as-a-gift",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Terrain Hotel Dundee Breaks Ground on $73 Million Development, Marking a New Chapter for Oregon Wine Country",
+      "summary": "Oregon wine country marks a new development chapter as the Terrain Hotel Dundee breaks ground on a $73 million project.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Registration Open for Embracing Hybrid Grapes 2027",
+      "summary": "Registration is officially open for the upcoming Embracing Hybrid Grapes 2027 event.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Bankruptcy Forces Pioneering Paso Robles Winery to Close. What Happened?",
+      "summary": "A pioneering Paso Robles winery has been forced to shut its doors following bankruptcy issues.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 12/13/26",
+      "summary": "필자가 웹상에서 흥미롭게 읽은 와인 관련 소식을 한데 모아 소개하는 주간 뉴스 roundup입니다.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Wines of…Did You Say Calabria? Food-Friendly and Planet-Friendly Librandi Wines from Southern Italy",
+      "summary": "Italy's renowned Librandi Winery in Calabria produces award-winning wines while committing to sustainable agriculture and water conservation.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Why You Should Know More About California’s Wente Vineyards",
+      "summary": "The historic Wente Family Vineyards, producing wine continuously since 1883, is the origin of three-quarters of California's famous chardonnay vines.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Sampling Wine and History at a Medieval Estate in Tuscany: Castello di Meleto",
+      "summary": "A visitor experiences a blend of rich history and wine tasting at Castello di Meleto, a Tuscan estate featuring a castle tower dating back to 1256.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Mainlining on mainland Greek wines",
+      "summary": "A tasting session of 91 exciting Greek wines brings a diverse array of mainland varieties and winemaking stories to the table.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Festive gifts 2026 – wine books",
+      "summary": "A curated selection of the best wine books makes for ideal festive gifts for enthusiasts this season.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Jancis Robinson",
+      "title": "Smart 2024 bordeaux assessed",
+      "summary": "An expert assessment evaluates the quality and potential of smart Bordeaux wines from the 2024 vintage.",
+      "url": "https://www.jancisrobinson.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of contributions.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "As the guiding force behind the Old Vine Project, Rosa Kruger has reshaped how South Africa recognizes and safeguards its viticultural inheritance.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "A Mighty Fortress Is Our God: A Tribute to Pierre Trimbach",
+      "summary": "Following his death in Alsace on January 31, 2026, Pierre Trimbach is remembered and commemorated with every glass of Trimbach wine.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Making Amends: 1996 & 2006 Bordeaux",
+      "summary": "Neal Martin presents a retrospective set of reviews revisiting the pivotal 1996 and 2006 Bordeaux vintages.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Montevertine: Le Pergole Torte 1988-2021 at Vinous Icons Italy",
+      "summary": "Antonio Galloni explores a vertical tasting of Le Pergole Torte from 1988 to 2021, celebrating Sergio Manetti's legendary 100% Sangiovese creation.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Napa Valley 2024 & 2025: Sign o' the Times",
+      "summary": "Antonio Galloni reports on a transformative period in Napa Valley, focusing on the newly bottled 2024s alongside 2025 barrel samples and 2023 releases.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Italianity: What Makes Italian Wine Italian?",
+      "summary": "Jessica Dupuy and Master of Wine Andrea Lonardi explore what makes Italian wine unique in excerpts from their new book.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "Silicon Valley Bank's 25th annual report highlights early signs of recovery and key takeaways for a declining wine industry.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "SevenFifty Daily’s Most Popular Articles of 2025",
+      "summary": "The most-read stories of the year focused on major industry issues like tariffs as well as educational deep dives into viticulture and wine aging.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "UK importers on exciting potential of Rhône’s Duché d’Uzès wines",
+      "summary": "UK importers discuss the exciting market potential and unique qualities found in the wines of Rhône’s Duché d’Uzès.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "Erni Loosen’s quest to express terroir through aged Riesling",
+      "summary": "Erni Loosen shares his ongoing journey and philosophy of expressing authentic terroir through aged Riesling.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "Mike Ratcliffe on setting the right path for Stellenbosch Wine Routes",
+      "summary": "Mike Ratcliffe reflects on the strategic steps needed to guide the Stellenbosch Wine Routes toward future success.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces the IWSC Top 10 Young Winemakers of Georgia who are blending rich vinous history with modern winemaking philosophies.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging and innovative slow wine movement taking place in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "BuzzBallz and MOTH lead 17% surge in cocktail sales as beer and wine decline",
+      "summary": "Strong ready-to-drink cocktail sales are driving growth while traditional beer and wine categories experience declines.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "Why Christmas is becoming the biggest occasion for 0% sparkling wine",
+      "summary": "Christmas has emerged as the key sales season for alcohol-free sparkling wine as shoppers favor festive and celebratory brands.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Republic of Georgia",
+      "summary": "Jamal Rayyis explores the wine culture and offerings of the Republic of Georgia in this November 2024 article.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "A vin miraculeux from Fronton, in France’s Southwest",
+      "summary": "Joshua Greene highlights a miraculous wine from Fronton located in France’s Southwest region.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Latest Releases from France’s Southwest",
+      "summary": "Joshua Greene reviews the latest wine releases coming out of France’s Southwest region.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Morandé Wine Group unveils new mid-strength cherry rosé-style wine",
+      "summary": "Morandé Wine Group has introduced a mid-strength cherry rosé-style wine for global markets that blends cherry wine with Sauvignon Blanc.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Maison Pommery and Henkell International end partnership discussions",
+      "summary": "Champagne producer Maison Pommery & Associés has called off its exclusive partnership discussions with sparkling wine group Henkell International.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Job Openings for Cooks in Canada Rose 29.1% From a Year Earlier",
+      "summary": "Canada experienced a 29.1% year-over-year increase in job openings for cooks.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Sales at Established Restaurants, Pubs and Bars in Great Britain Fell 0.4% in November",
+      "summary": "Great Britain saw a 0.4% decline in sales across established restaurants, pubs, and bars during November.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Spain’s National Restaurant Labor Deal Will Expand to Franchised Outlets",
+      "summary": "Spain is expanding its national restaurant labor agreement to include franchised outlets.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "World Vine and Wine Day 2026",
+      "title_ko": "World Vine and Wine Day 2026",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV releases 2026 world wine production first estimates",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "We&#039;re hiring a Custodian",
+      "title_ko": "We&#039;re hiring a Custodian",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/were-hiring",
+      "date": ""
+    },
+    {
+      "source": "IWSR Insight",
+      "title": "Sparkling wine stands firm amid UK market challenges",
+      "summary": "As overall wine consumption continues to decline in the UK, sparkling wine is holding up better than expected.",
+      "url": "https://www.theiwsr.com/insight/",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "Fewer Bottles, Bigger Value: What 2026 Reveals ...",
+      "summary": "Moldova sold fewer litres of wine abroad in 2026 but earned almost as much, highlighting winners, losers, and new markets reshaping its exports.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "France’s Bigger 2026 Harvest Can’t Ease Bordeau...",
+      "summary": "France increased its 2026 harvest forecast while Bordeaux land values dropped significantly, contrasting with Burgundy's market position.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "Burgundy Exports More Bottles but Earns Less, a...",
+      "summary": "Burgundy increased its bottle exports over a 12-month period, but total revenue decreased due to a notable drop in US sales.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "SVB State of the US Wine Industry",
+      "title": "2026 State of the Wine Industry Report",
+      "summary": "SVB의 2026년 미국 와인 산업 보고서는 시장 변화에 대응하는 상위 와인너리와 그렇지 못한 하위 와인너리 간의 뚜렷한 격차를 조명합니다.",
+      "url": "https://www.svb.com/trends-insights/reports/wine-report",
+      "date": ""
+    },
+    {
+      "source": "SVB State of the US Wine Industry",
+      "title": "State of the US Wine Industry 2026 Videocast",
+      "summary": "비디오캐스트와 주요 시사점을 통해 고령화와 젊은 세대의 음주 트렌드 변화 속에서 와인 산업이 직면한 과제와 안정화 전망을 다룹니다.",
+      "url": "https://www.svb.com/trends-insights/reports/wine-report",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "As Older Buyers Pull Back, Younger Consumer Trade Up to $50+ Wines",
+      "summary": "고령 소비자들이 구매를 줄이는 동안 젊은 소비자들이 50달러 이상의 고가 와인으로 소비를 늘리고 있다는 내용의 기사입니다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "Wine Tastes Better To Some GLP-1 Users. Why?",
+      "summary": "일부 GLP-1 사용자들에게 와인이 더 맛있게 느껴지는 이유를 탐구한 기사입니다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    },
+    {
+      "source": "Wine Market Council",
+      "title": "How One Winery Is Fighting an Industry Slump",
+      "summary": "업계의 불황 속에서 한 와이너리가 어떻게 이를 극복하고 있는지 다룬 기사입니다.",
+      "url": "https://winemarketcouncil.com/press/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
