@@ -1,0 +1,302 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Decanter",
+      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixa",
+      "title_ko": "Deiva: Tempos Vega Sicilia, Rías Baixa에서 새 프로젝트 공개",
+      "summary_ko": "승자와 준우승자 확인...",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Decanter",
+      "title": "DWWA success story: The impact of Balfour’s DWWA Best in Show",
+      "title_ko": "DWWA 성공 사례: Balfour의 DWWA 최고 쇼의 영향",
+      "summary_ko": "전문가의 통찰력 제공...",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Decanter",
+      "title": "Decanter Flavours Spain &amp; Portugal",
+      "title_ko": "Decanter Flavors 스페인 및 포르투갈",
+      "summary_ko": "DFWE London 2026의 하이라이트",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "New Farm Bill Includes Critical Support For Wine Sector",
+      "summary": "The new Farm Bill includes critical support measures aimed at helping the wine sector.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Seven Independent NY Distributors Unite to Offer 62-County Wine & Spirits Alternative Ahead of Empire Merchants Exit",
+      "summary": "Seven independent New York distributors have united to provide a statewide wine and spirits alternative ahead of Empire Merchants' exit.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Barefoot Wine Introduces Fantrovert, Teaming Up with Jesse Palmer to Help Football Fans Find Their Gameday Crew",
+      "summary": "Barefoot Wine has partnered with Jesse Palmer to launch Fantrovert, helping football fans connect with their gameday crew.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Harpers",
+      "title": "Champagne retail sales grew in 2026 despite drinks market contraction",
+      "summary": "Champagne retail sales managed to achieve growth in 2026 even as the broader drinks market experienced a contraction.",
+      "url": "https://harpers.co.uk/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 12/13/26",
+      "summary": "This article provides a weekly roundup of interesting wine stories found across the web for the week of December 13, 2026.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Vinography Unboxed: Week of 12/6/26",
+      "summary": "A weekly review highlighting the various wine samples delivered to the author's doorstep during the week of December 6, 2026.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "The Best of Martinborough Pinot Noir: Tasting the 2024 Wairarapa Selection",
+      "summary": "An exploration and tasting review of the 2024 Wairarapa Selection, showcasing the finest Pinot Noir from New Zealand's Martinborough region.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Wines of…Did You Say Calabria? Food-Friendly and Planet-Friendly Librandi Wines from Southern Italy",
+      "summary": "Calabria's leading winery, Librandi, is dedicated to sustainable agriculture and reducing its carbon footprint while crafting award-winning food-friendly wines.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Why You Should Know More About California’s Wente Vineyards",
+      "summary": "With a winemaking heritage dating back to 1883, the Wente Family Vineyards are the origin of three-quarters of California's famous chardonnay vines.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Sampling Wine and History at a Medieval Estate in Tuscany: Castello di Meleto",
+      "summary": "A stay at the 13th-century Castello di Meleto in Tuscany offers a delightful blend of rich history and exceptional wine tasting.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of contributions.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "Rosa Kruger, as the guiding force behind the Old Vine Project, has reshaped how South Africa recognizes and safeguards its viticultural inheritance.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "A Mighty Fortress Is Our God: A Tribute to Pierre Trimbach",
+      "summary": "Following the passing of Pierre Trimbach in Alsace, he is remembered and commemorated through every glass of Trimbach wine.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Portugal: An Initial Exploration",
+      "summary": "Vinous initiates its coverage of Portugal with an inaugural report featuring nearly 400 reviews ranging from Vinho Verde to Douro wines.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinous",
+      "title": "Making Amends: 1996 & 2006 Bordeaux",
+      "summary": "Neal Martin presents a dedicated set of reviews from the pivotal 1996 and 2006 Bordeaux vintages to make up for their absence in an earlier article.",
+      "url": "https://vinous.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Italianity: What Makes Italian Wine Italian?",
+      "summary": "Jessica Dupuy and Master of Wine Andrea Lonardi consider what makes Italian wine Italian through excerpted essays from their new book.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "The 25th annual Silicon Valley Bank report highlights early signs of recovery and key takeaways for a declining wine industry.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "SevenFifty Daily’s Most Popular Articles of 2025",
+      "summary": "This year's most-read stories focused on major industry issues like tariffs as well as educational deep dives into viticulture and wine aging.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "Erni Loosen’s quest to express terroir through aged Riesling",
+      "summary": "Erni Loosen explores the expression of terroir through the unique qualities of aged Riesling.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "How top co-op brand Arnaldo Rivera is going against the grain in Barolo",
+      "summary": "Arnaldo Rivera breaks traditional norms as a top cooperative brand producing distinctive Barolo wines.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "The Buyer",
+      "title": "Duché d’Uzès’ producers look to stand out in southern Rhône",
+      "summary": "Producers from Duché d’Uzès are making efforts to distinguish themselves within the southern Rhône wine region.",
+      "url": "https://www.the-buyer.net/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces Georgia's top young winemakers who are honoring vinous history while introducing modern philosophies.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging and unique slow wine movement happening in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "BuzzBallz and MOTH lead 17% surge in cocktail sales as beer and wine decline",
+      "summary": "Strong ready-to-drink cocktail sales are driving growth and highlighting a bright spot for producers amidst falling sales in traditional alcohol categories.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "Why Christmas is becoming the biggest occasion for 0% sparkling wine",
+      "summary": "Christmas has emerged as the peak sales season for alcohol-free sparkling wine as consumers favor celebratory brands over moderation-focused ones.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "A vin miraculeux from Fronton, in France’s Southwest",
+      "summary": "Joshua Greene highlights a remarkable and miraculous wine from the Fronton region in southwestern France.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Latest Releases from France’s Southwest",
+      "summary": "Joshua Greene reviews and provides insights on the newest wine releases coming out of southwestern France.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "China Approves Meituan’s Takeover of Maiyatian on Condition That They Operate Separately",
+      "summary": "China has approved Meituan's acquisition of Maiyatian under the condition that both entities continue to operate independently.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Rains Linked to El Niño Cut Brazil’s 2026 Barley Harvest by 18.7%",
+      "summary": "Adverse weather conditions associated with El Niño have resulted in an 18.7% reduction in Brazil's barley harvest for 2026.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Germany’s Sparkling Wine Sales Fell by a Mid-Single-Digit Percentage Through October 2026",
+      "summary": "Sparkling wine sales in Germany experienced a mid-single-digit percentage decline leading up to October 2026.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "World Vine and Wine Day 2026",
+      "title_ko": "World Vine and 2026년 와인 데이",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV, 2026년 세계 와인 생산량 최초 추정 발표",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "We&#039;re hiring a Custodian",
+      "title_ko": "관리인을 채용합니다",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/were-hiring",
+      "date": ""
+    },
+    {
+      "source": "IWSR Insight",
+      "title": "Sparkling wine stands firm amid UK market challenges",
+      "summary": "As overall wine consumption continues to decline in the UK, sparkling wine is holding up better than expected.",
+      "url": "https://www.theiwsr.com/insight/",
+      "date": ""
+    },
+    {
+      "source": "Wine-Intelligence",
+      "title": "Burgundy Exports More Bottles but Earns Less, a...",
+      "summary": "부르고뉴는 와인 수출 병 수가 증가했음에도 불구하고 미국 시장의 부진 등으로 인해 전체 매출은 감소했습니다.",
+      "url": "https://wine-intelligence.com/blogs/wine-news-insights-wine-intelligence-trends-data-reports",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Fine Wine Market Insights and Analysis That You Can Trust",
+      "summary": "Liv-ex Market Intelligence provides unbiased fine wine market analysis built on comprehensive transactional data to help businesses navigate shifting demands and make informed commercial decisions.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "Automation and Market Shifts in 2025",
+      "summary": "Despite early signs of recovery in 2025, the fine wine industry continues to face disruptions from renewed trade tensions and challenging En Primeur campaigns, requiring data-driven intelligence rather than intuition alone.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    },
+    {
+      "source": "Liv-ex",
+      "title": "How Market Intelligence Helps Fine Wine Businesses",
+      "summary": "Accessing independent transaction data allows fine wine businesses to spot emerging trends early, benchmark commercial performance, and optimize strategies across buying, selling, and pricing.",
+      "url": "https://www.liv-ex.com/blog-fine-wine-market-insights-and-analysis/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
