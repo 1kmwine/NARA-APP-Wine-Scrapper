@@ -1,8 +1,8 @@
 from __future__ import annotations
-import base64
+import os
 import re
 import time
-from typing import Protocol
+from pathlib import Path
 from urllib.parse import urlparse
 
 from .sources import NewsSource, YoutubeSource, WassapSource, InternationalSource, SourcesConfig
@@ -130,59 +130,68 @@ def parse_sources_document(text: str) -> SourcesConfig:
     )
 
 
-GITHUB_API_BASE = "https://api.github.com"
-SOURCES_REPO = "1kmwine/NARA-APP-Wine-Scrapper"
-SOURCES_PATH = "docs/scraping-sources.md"
+# 소스 설정 문서는 이 서버의 로컬 파일에서 읽는다. 예전엔 GitHub Contents API로
+# 가져왔는데, 저장소가 공개라 읽기에 토큰이 필요 없는데도 Authorization 헤더를 항상
+# 붙여서 **토큰이 만료되면 읽기까지 401로 깨졌다**(실측 2026-09-02, 2026-12-22 —
+# "소스 설정을 불러오지 못했습니다: 401 Unauthorized"). 로컬 파일이면 토큰·네트워크
+# 의존이 아예 없고, 소스 추가도 같은 파일에 바로 쓴다.
+#
+# 경로는 SOURCES_FILE 환경변수로 지정한다(개발서버 예:
+# /var/www/NID/wine-scraper-api/scraping-sources.md). 없으면 저장소 체크아웃의
+# docs/scraping-sources.md를 쓴다 — 로컬 개발에선 설정 없이 그대로 동작한다.
+SOURCES_FILE_ENV = "SOURCES_FILE"
+_DEFAULT_SOURCES_FILE = Path(__file__).resolve().parents[2] / "docs" / "scraping-sources.md"
 _CACHE_TTL_SECONDS = 30.0
 
-_cache: dict = {"text": None, "sha": None, "fetched_at": 0.0}
+_cache: dict = {"text": None, "stamp": None, "fetched_at": 0.0}
 
 
-class GitHubClient(Protocol):
-    def get(self, url: str, *, headers: dict | None = None, timeout: float | None = None): ...
-    def put(self, url: str, *, json: dict | None = None, headers: dict | None = None, timeout: float | None = None): ...
+class SourcesFileNotFoundError(Exception):
+    pass
 
 
-def _sources_url() -> str:
-    return f"{GITHUB_API_BASE}/repos/{SOURCES_REPO}/contents/{SOURCES_PATH}"
+def sources_file_path() -> Path:
+    configured = os.environ.get(SOURCES_FILE_ENV)
+    return Path(configured) if configured else _DEFAULT_SOURCES_FILE
 
 
-def _auth_headers(github_token: str) -> dict:
-    return {"Authorization": f"token {github_token}", "Accept": "application/vnd.github.v3+json"}
+def _file_stamp(path: Path) -> str:
+    """내용이 바뀌었는지 판단할 지문 — GitHub 시절의 blob SHA를 대신한다."""
+    stat = path.stat()
+    return f"{stat.st_mtime_ns}:{stat.st_size}"
 
 
-def _fetch_sources_document(client: GitHubClient, github_token: str) -> tuple[str, str]:
-    response = client.get(_sources_url(), headers=_auth_headers(github_token), timeout=10.0)
-    response.raise_for_status()
-    body = response.json()
-    text = base64.b64decode(body["content"] + "==").decode("utf-8")
-    return text, body["sha"]
+def _read_sources_document() -> tuple[str, str]:
+    path = sources_file_path()
+    try:
+        return path.read_text(encoding="utf-8"), _file_stamp(path)
+    except FileNotFoundError as exc:
+        raise SourcesFileNotFoundError(
+            f"소스 설정 파일이 없습니다: {path} ({SOURCES_FILE_ENV} 환경변수로 경로를 지정하세요)"
+        ) from exc
 
 
-def load_sources_document(
-    client: GitHubClient, github_token: str, *, force_refresh: bool = False
-) -> tuple[str, str]:
-    """GitHub Contents API로 scraping-sources.md 원문+SHA를 가져온다.
+def load_sources_document(*, force_refresh: bool = False) -> tuple[str, str]:
+    """로컬 파일에서 scraping-sources.md 원문과 지문을 읽는다.
 
-    raw.githubusercontent.com은 CDN 캐시로 수분간 구버전을 반환할 수 있어 Contents API를
-    쓴다 (WINE-BRIEFING/scrape.py와 동일한 이유). _CACHE_TTL_SECONDS 동안은 재사용해 job마다
-    반복 호출하지 않는다. 소스 추가 직후에는 force_refresh=True로 무효화한다.
+    _CACHE_TTL_SECONDS 동안은 재사용해 job마다 반복해서 읽지 않는다. 소스 추가
+    직후에는 force_refresh=True로 무효화한다.
     """
     now = time.monotonic()
     if not force_refresh and _cache["text"] is not None and now - _cache["fetched_at"] < _CACHE_TTL_SECONDS:
-        return _cache["text"], _cache["sha"]
-    text, sha = _fetch_sources_document(client, github_token)
-    _cache.update(text=text, sha=sha, fetched_at=now)
-    return text, sha
+        return _cache["text"], _cache["stamp"]
+    text, stamp = _read_sources_document()
+    _cache.update(text=text, stamp=stamp, fetched_at=now)
+    return text, stamp
 
 
 def invalidate_sources_cache() -> None:
-    _cache.update(text=None, sha=None, fetched_at=0.0)
+    _cache.update(text=None, stamp=None, fetched_at=0.0)
 
 
-def load_sources(client: GitHubClient, github_token: str, *, force_refresh: bool = False) -> SourcesConfig:
-    """GitHub에서 로드+파싱까지 한 번에 수행하는 편의 함수."""
-    text, _sha = load_sources_document(client, github_token, force_refresh=force_refresh)
+def load_sources(*, force_refresh: bool = False) -> SourcesConfig:
+    """로드+파싱까지 한 번에 수행하는 편의 함수."""
+    text, _stamp = load_sources_document(force_refresh=force_refresh)
     return parse_sources_document(text)
 
 
@@ -232,32 +241,33 @@ def _insert_bullet_after_section(text: str, section_header_prefix: str, new_bull
     return text[:start] + "".join(lines) + text[section_end:]
 
 
-def _commit(client: GitHubClient, github_token: str, new_text: str, sha: str, message: str) -> None:
-    payload = {
-        "message": message,
-        "content": base64.b64encode(new_text.encode("utf-8")).decode("ascii"),
-        "sha": sha,
-    }
-    response = client.put(_sources_url(), json=payload, headers=_auth_headers(github_token), timeout=20.0)
-    if response.status_code == 409:
+def _commit(new_text: str, stamp: str) -> None:
+    """읽은 뒤 파일이 바뀌지 않았을 때만 저장한다(읽기-수정-쓰기 경합 방지).
+
+    같은 디렉터리에 임시 파일로 쓰고 os.replace로 바꾼다 — 쓰는 도중 다른
+    요청이 반쯤 쓰인 파일을 읽는 일이 없게 하기 위함."""
+    path = sources_file_path()
+    if _file_stamp(path) != stamp:
         raise SourcesWriteConflictError("다른 프로세스가 먼저 문서를 수정했습니다. 다시 시도해주세요.")
-    response.raise_for_status()
+    tmp_path = path.with_name(f"{path.name}.tmp")
+    tmp_path.write_text(new_text, encoding="utf-8")
+    os.replace(tmp_path, path)
     invalidate_sources_cache()
 
 
-def add_news_source(client: GitHubClient, github_token: str, *, press: str, category: str, query: str, url: str) -> None:
-    text, sha = load_sources_document(client, github_token, force_refresh=True)
+def add_news_source(*, press: str, category: str, query: str, url: str) -> None:
+    text, stamp = load_sources_document(force_refresh=True)
     domain = _domain_from_url(url)
     existing = parse_sources_document(text)
     if any(s.domain == domain for s in existing.news):
         raise DuplicateSourceError(f"이미 등록된 URL입니다: {url}")
     new_row = f"| {press} | {category} | {query} | {url} |"
     new_text = _insert_table_row_after_section(text, "## 국내 뉴스·매거진", new_row)
-    _commit(client, github_token, new_text, sha, f"docs: 뉴스 소스 추가 - {press}")
+    _commit(new_text, stamp)
 
 
-def add_youtube_source(client: GitHubClient, github_token: str, *, name: str, url: str, channel_id: str = "") -> None:
-    text, sha = load_sources_document(client, github_token, force_refresh=True)
+def add_youtube_source(*, name: str, url: str, channel_id: str = "") -> None:
+    text, stamp = load_sources_document(force_refresh=True)
     existing = parse_sources_document(text)
     handle_match = re.search(r'youtube\.com/@([\w.-]+)', url)
     handle = handle_match.group(1) if handle_match else ""
@@ -265,20 +275,20 @@ def add_youtube_source(client: GitHubClient, github_token: str, *, name: str, ur
         raise DuplicateSourceError(f"이미 등록된 채널입니다: {url}")
     new_row = f"| {name} | {url} | {channel_id} |"
     new_text = _insert_table_row_after_section(text, "## 유튜브", new_row)
-    _commit(client, github_token, new_text, sha, f"docs: 유튜브 소스 추가 - {name}")
+    _commit(new_text, stamp)
 
 
-def add_wassap_source(client: GitHubClient, github_token: str, *, url: str, clubid: str) -> None:
-    text, sha = load_sources_document(client, github_token, force_refresh=True)
+def add_wassap_source(*, url: str, clubid: str) -> None:
+    text, stamp = load_sources_document(force_refresh=True)
     existing = parse_sources_document(text)
     if any(s.clubid == clubid for s in existing.wassap):
         raise DuplicateSourceError(f"이미 등록된 카페입니다: {url}")
     new_bullet = f"- {url} (clubid: {clubid})"
     new_text = _insert_bullet_after_section(text, "### 와쌉", new_bullet)
-    _commit(client, github_token, new_text, sha, f"docs: 와쌉 소스 추가 - {url}")
+    _commit(new_text, stamp)
 
 
-def add_international_source(client: GitHubClient, github_token: str, *, name: str, url: str, note: str = "") -> None:
+def add_international_source(*, name: str, url: str, note: str = "") -> None:
     """해외소스는 사이트마다 전용 파서가 collectors.py에 있어야 실제로 수집된다
     (collect_international 참고, 범용 파서 없음). 예전엔 여기서 무조건 "✅ 수집
     중"으로 기록해서, 파서 없는 사이트를 추가하면 검색할 때마다 100% 실패했다
@@ -288,7 +298,7 @@ def add_international_source(client: GitHubClient, github_token: str, *, name: s
     들어가게 한다(_parse_international이 ❌는 걸러냄)."""
     from .collectors import _INTERNATIONAL_PARSERS
 
-    text, sha = load_sources_document(client, github_token, force_refresh=True)
+    text, stamp = load_sources_document(force_refresh=True)
     existing = parse_sources_document(text)
     if any(s.name == name for s in existing.international):
         raise DuplicateSourceError(f"이미 등록된 소스입니다: {name}")
@@ -299,4 +309,4 @@ def add_international_source(client: GitHubClient, github_token: str, *, name: s
         note = (note + " — " if note else "") + "전용 파서 미구현(사이트마다 직접 구현 필요, 개발자 문의)"
     new_row = f"| {name} | {status} | {url} | {note} |"
     new_text = _insert_table_row_after_section(text, "## 해외·통계·이벤트", new_row)
-    _commit(client, github_token, new_text, sha, f"docs: 해외소스 추가 - {name}")
+    _commit(new_text, stamp)

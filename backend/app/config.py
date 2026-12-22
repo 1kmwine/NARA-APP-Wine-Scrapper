@@ -28,6 +28,7 @@ def get_settings() -> Settings:
         db_database=os.environ["DB_DATABASE"],
         naver_client_id=os.environ["NAVER_CLIENT_ID"],
         naver_client_secret=os.environ["NAVER_CLIENT_SECRET"],
-        github_token=os.environ["GITHUB_TOKEN"],
+        # 소스 설정을 로컬 파일에서 읽게 된 뒤로 필수가 아니다(2026-12-22) — 없으면 빈 값.
+        github_token=os.environ.get("GITHUB_TOKEN", ""),
         naver_cookie=os.environ["NAVER_COOKIE"],
     )

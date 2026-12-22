@@ -133,62 +133,62 @@ import base64
 from app.source_config import load_sources_document, invalidate_sources_cache
 
 
-class FakeGitHubResponse:
-    def __init__(self, payload=None, status_code=200):
-        self._payload = payload or {}
-        self.status_code = status_code
+import os
 
-    def raise_for_status(self):
-        if self.status_code >= 400:
-            raise RuntimeError(f"HTTP {self.status_code}")
+import pytest
 
-    def json(self):
-        return self._payload
+from app.source_config import SOURCES_FILE_ENV, SourcesFileNotFoundError, sources_file_path
 
 
-class FakeGitHubClient:
-    def __init__(self, text, sha="abc123"):
-        content_b64 = base64.b64encode(text.encode("utf-8")).decode("ascii")
-        self._response = FakeGitHubResponse({"content": content_b64, "sha": sha})
-        self.calls = 0
-
-    def get(self, url, *, headers=None, timeout=None):
-        self.calls += 1
-        return self._response
-
-
-def test_load_sources_document_returns_text_and_sha():
-    client = FakeGitHubClient("hello world", sha="sha1")
+@pytest.fixture
+def sources_file(tmp_path, monkeypatch):
+    """소스 설정 파일을 임시 경로에 두고 SOURCES_FILE로 가리킨다 —
+    이제 GitHub가 아니라 이 서버의 로컬 파일이 정본이다."""
+    path = tmp_path / "scraping-sources.md"
+    monkeypatch.setenv(SOURCES_FILE_ENV, str(path))
     invalidate_sources_cache()
-    text, sha = load_sources_document(client, "token")
+    return path
+
+
+def test_sources_file_path_follows_env(sources_file):
+    assert sources_file_path() == sources_file
+
+
+def test_load_sources_document_reads_local_file(sources_file):
+    sources_file.write_text("hello world", encoding="utf-8")
+    text, stamp = load_sources_document()
     assert text == "hello world"
-    assert sha == "sha1"
-    assert client.calls == 1
+    assert stamp  # 지문은 비어있지 않다(mtime:size)
 
 
-def test_load_sources_document_uses_cache_on_second_call():
-    client = FakeGitHubClient("cached text")
+def test_load_sources_document_uses_cache_on_second_call(sources_file):
+    sources_file.write_text("v1", encoding="utf-8")
+    assert load_sources_document()[0] == "v1"
+    sources_file.write_text("v2", encoding="utf-8")
+    assert load_sources_document()[0] == "v1"  # TTL 동안 캐시 재사용
+
+
+def test_load_sources_document_force_refresh_bypasses_cache(sources_file):
+    sources_file.write_text("v1", encoding="utf-8")
+    load_sources_document()
+    sources_file.write_text("v2", encoding="utf-8")
+    assert load_sources_document(force_refresh=True)[0] == "v2"
+
+
+def test_invalidate_sources_cache_forces_reread(sources_file):
+    sources_file.write_text("v1", encoding="utf-8")
+    load_sources_document()
+    sources_file.write_text("v2", encoding="utf-8")
     invalidate_sources_cache()
-    load_sources_document(client, "token")
-    load_sources_document(client, "token")
-    assert client.calls == 1
+    assert load_sources_document()[0] == "v2"
 
 
-def test_load_sources_document_force_refresh_bypasses_cache():
-    client = FakeGitHubClient("v1")
-    invalidate_sources_cache()
-    load_sources_document(client, "token")
-    load_sources_document(client, "token", force_refresh=True)
-    assert client.calls == 2
-
-
-def test_invalidate_sources_cache_forces_refetch():
-    client = FakeGitHubClient("v1")
-    invalidate_sources_cache()
-    load_sources_document(client, "token")
-    invalidate_sources_cache()
-    load_sources_document(client, "token")
-    assert client.calls == 2
+def test_missing_sources_file_raises_explaining_error(sources_file):
+    # 파일을 만들지 않은 상태 — 경로와 환경변수 이름이 메시지에 있어야 고칠 수 있다.
+    with pytest.raises(SourcesFileNotFoundError) as exc:
+        load_sources_document()
+    assert str(sources_file) in str(exc.value)
+    assert SOURCES_FILE_ENV in str(exc.value)
 
 
 from app.source_config import (
@@ -230,86 +230,70 @@ WRITE_FIXTURE = """# 스크래핑 소스 목록
 """
 
 
-class RecordingGitHubClient(FakeGitHubClient):
-    def __init__(self, text, sha="sha1", put_status=200):
-        super().__init__(text, sha)
-        self.put_calls = []
-        self._put_status = put_status
-
-    def put(self, url, *, json=None, headers=None, timeout=None):
-        self.put_calls.append((url, json, headers))
-        return FakeGitHubResponse({"content": {}}, status_code=self._put_status)
+def test_add_news_source_writes_back_to_the_file(sources_file):
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
+    add_news_source(press="한국경제", category="뉴스", query="한국경제 와인", url="https://www.hankyung.com/")
+    assert "한국경제" in sources_file.read_text(encoding="utf-8")
 
 
-def test_add_news_source_inserts_row_and_commits():
-    client = RecordingGitHubClient(WRITE_FIXTURE)
-    invalidate_sources_cache()
-    add_news_source(client, "token", press="한국경제", category="뉴스", query="한국경제 와인", url="https://www.hankyung.com/")
-    assert len(client.put_calls) == 1
-    _url, payload, _headers = client.put_calls[0]
-    committed_text = base64.b64decode(payload["content"]).decode("utf-8")
-    assert "한국경제" in committed_text
-    assert payload["sha"] == "sha1"
+def test_add_source_leaves_no_temp_file(sources_file):
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
+    add_news_source(press="한국경제", category="뉴스", query="한국경제 와인", url="https://www.hankyung.com/")
+    assert list(sources_file.parent.iterdir()) == [sources_file]
 
 
-def test_add_news_source_rejects_duplicate_domain():
-    client = RecordingGitHubClient(WRITE_FIXTURE)
-    invalidate_sources_cache()
-    import pytest
+def test_add_news_source_rejects_duplicate_domain(sources_file):
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
     with pytest.raises(DuplicateSourceError):
-        add_news_source(client, "token", press="와인21 재등록", category="매거진", query="와인21", url="https://www.wine21.com/other")
-    assert client.put_calls == []
+        add_news_source(press="와인21 재등록", category="매거진", query="와인21", url="https://www.wine21.com/other")
+    assert sources_file.read_text(encoding="utf-8") == WRITE_FIXTURE  # 파일은 그대로
 
 
-def test_add_youtube_source_inserts_row():
-    client = RecordingGitHubClient(WRITE_FIXTURE)
-    invalidate_sources_cache()
-    add_youtube_source(client, "token", name="양갱", url="https://www.youtube.com/@yanggangtv", channel_id="UCohsv4KNeRzmj7E6ipE8COA")
-    _url, payload, _headers = client.put_calls[0]
-    committed_text = base64.b64decode(payload["content"]).decode("utf-8")
-    assert "yanggangtv" in committed_text
+def test_add_youtube_source_inserts_row(sources_file):
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
+    add_youtube_source(name="양갱", url="https://www.youtube.com/@yanggangtv", channel_id="UCohsv4KNeRzmj7E6ipE8COA")
+    assert "yanggangtv" in sources_file.read_text(encoding="utf-8")
 
 
-def test_add_wassap_source_inserts_bullet():
-    client = RecordingGitHubClient(WRITE_FIXTURE)
-    invalidate_sources_cache()
-    add_wassap_source(client, "token", url="https://cafe.naver.com/anothercafe", clubid="99999")
-    _url, payload, _headers = client.put_calls[0]
-    committed_text = base64.b64decode(payload["content"]).decode("utf-8")
-    assert "anothercafe" in committed_text
-    assert "99999" in committed_text
+def test_add_wassap_source_inserts_bullet(sources_file):
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
+    add_wassap_source(url="https://cafe.naver.com/anothercafe", clubid="99999")
+    written = sources_file.read_text(encoding="utf-8")
+    assert "anothercafe" in written and "99999" in written
 
 
-def test_add_wassap_source_rejects_duplicate_url():
-    client = RecordingGitHubClient(WRITE_FIXTURE)
-    invalidate_sources_cache()
-    import pytest
+def test_add_wassap_source_rejects_duplicate_url(sources_file):
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
     with pytest.raises(DuplicateSourceError):
-        add_wassap_source(client, "token", url="https://cafe.naver.com/winerack24", clubid="10050146")
+        add_wassap_source(url="https://cafe.naver.com/winerack24", clubid="10050146")
 
 
-def test_add_international_source_inserts_row():
-    client = RecordingGitHubClient(WRITE_FIXTURE)
-    invalidate_sources_cache()
-    add_international_source(client, "token", name="OIV", url="https://www.oiv.int/news/press", note="비고")
-    _url, payload, _headers = client.put_calls[0]
-    committed_text = base64.b64decode(payload["content"]).decode("utf-8")
-    assert "OIV" in committed_text
-    assert "✅" in committed_text
+def test_add_international_source_inserts_row(sources_file):
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
+    add_international_source(name="OIV", url="https://www.oiv.int/news/press", note="비고")
+    written = sources_file.read_text(encoding="utf-8")
+    assert "OIV" in written and "✅" in written
 
 
-def test_add_source_raises_conflict_on_409():
-    client = RecordingGitHubClient(WRITE_FIXTURE, put_status=409)
-    invalidate_sources_cache()
-    import pytest
+def test_add_source_raises_conflict_when_file_changed_underneath(sources_file, monkeypatch):
+    # 읽은 뒤 다른 프로세스가 파일을 바꾸면 덮어쓰지 않고 충돌로 알린다.
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
+    import app.source_config as sc
+    real_insert = sc._insert_table_row_after_section
+
+    def insert_then_touch(text, header, row):
+        result = real_insert(text, header, row)
+        sources_file.write_text(WRITE_FIXTURE + "\n<!-- 다른 프로세스 수정 -->\n", encoding="utf-8")
+        return result
+
+    monkeypatch.setattr(sc, "_insert_table_row_after_section", insert_then_touch)
     with pytest.raises(SourcesWriteConflictError):
-        add_news_source(client, "token", press="새매체", category="뉴스", query="새매체 와인", url="https://newmedia.example.com/")
+        add_news_source(press="새매체", category="뉴스", query="새매체 와인", url="https://newmedia.example.com/")
 
 
-def test_add_source_invalidates_cache_after_write():
-    client = RecordingGitHubClient(WRITE_FIXTURE)
-    invalidate_sources_cache()
-    load_sources_document(client, "token")
-    add_news_source(client, "token", press="새매체", category="뉴스", query="새매체 와인", url="https://newmedia.example.com/")
+def test_add_source_invalidates_cache_after_write(sources_file):
+    sources_file.write_text(WRITE_FIXTURE, encoding="utf-8")
+    load_sources_document()
+    add_news_source(press="새매체", category="뉴스", query="새매체 와인", url="https://newmedia.example.com/")
     from app.source_config import _cache
     assert _cache["text"] is None

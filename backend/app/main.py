@@ -122,8 +122,8 @@ def _get_all_channel_prices() -> list[dict]:
 
 
 def _load_current_sources():
-    with httpx.Client() as client:
-        return source_config.load_sources(client, settings.github_token)
+    # 소스 설정은 이 서버의 로컬 파일에서 읽는다(GitHub 호출 없음) — source_config 참고.
+    return source_config.load_sources()
 
 
 def _run_job_in_background(job_id: str, sources, wine_name: str, brand: str) -> None:
@@ -414,7 +414,7 @@ def add_source(payload: AddSourceRequest):
             if not (payload.press and payload.query and payload.url):
                 raise HTTPException(status_code=400, detail="매체명/검색어/URL을 모두 입력해주세요")
             source_config.add_news_source(
-                client, settings.github_token, press=payload.press,
+                press=payload.press,
                 category=payload.news_category or "뉴스", query=payload.query, url=payload.url,
             )
         elif payload.category == "youtube":
@@ -432,20 +432,22 @@ def add_source(payload: AddSourceRequest):
                         detail="Channel ID를 자동으로 찾지 못했습니다. 직접 입력해주세요",
                     )
             source_config.add_youtube_source(
-                client, settings.github_token, name=payload.channel_name, url=payload.url, channel_id=channel_id,
+                name=payload.channel_name, url=payload.url, channel_id=channel_id,
             )
         elif payload.category == "wassap":
             if not (payload.url and payload.clubid):
                 raise HTTPException(status_code=400, detail="카페 URL/clubid를 입력해주세요")
-            source_config.add_wassap_source(client, settings.github_token, url=payload.url, clubid=payload.clubid)
+            source_config.add_wassap_source(url=payload.url, clubid=payload.clubid)
         elif payload.category == "international":
             if not (payload.source_name and payload.url):
                 raise HTTPException(status_code=400, detail="소스명/URL을 입력해주세요")
             source_config.add_international_source(
-                client, settings.github_token, name=payload.source_name, url=payload.url, note=payload.note,
+                name=payload.source_name, url=payload.url, note=payload.note,
             )
         else:
             raise HTTPException(status_code=400, detail=f"알 수 없는 카테고리: {payload.category}")
+    except source_config.SourcesFileNotFoundError as exc:
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
     except source_config.DuplicateSourceError as exc:
         raise HTTPException(status_code=409, detail=str(exc)) from exc
     except source_config.SourcesWriteConflictError as exc:
