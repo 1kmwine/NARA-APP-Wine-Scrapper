@@ -27,7 +27,7 @@ def test_get_settings_reads_env_vars(monkeypatch):
     assert settings.naver_cookie == "NID_AUT=x; NID_SES=y"
 
 
-def test_get_settings_raises_when_github_token_missing(monkeypatch):
+def test_get_settings_allows_missing_github_token(monkeypatch):
     monkeypatch.setenv("DB_HOST", "db.example.com")
     monkeypatch.setenv("DB_PORT", "3307")
     monkeypatch.setenv("DB_USERNAME", "u")
@@ -38,8 +38,8 @@ def test_get_settings_raises_when_github_token_missing(monkeypatch):
     monkeypatch.setenv("NAVER_COOKIE", "x")
     monkeypatch.delenv("GITHUB_TOKEN", raising=False)
 
-    with pytest.raises(KeyError):
-        get_settings()
+    # 소스 설정을 로컬 파일에서 읽게 된 뒤로 GITHUB_TOKEN은 필수가 아니다(2026-12-22).
+    assert get_settings().github_token == ""
 
 
 def test_get_settings_raises_when_required_env_var_missing(monkeypatch):

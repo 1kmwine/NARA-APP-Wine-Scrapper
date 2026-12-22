@@ -181,7 +181,7 @@ def test_get_job_splits_results_and_failures(monkeypatch):
 def test_add_news_source_success(monkeypatch):
     calls = {}
 
-    def fake_add_news_source(client, token, **kwargs):
+    def fake_add_news_source(**kwargs):
         calls.update(kwargs)
 
     monkeypatch.setattr(main_module.source_config, "add_news_source", fake_add_news_source)
@@ -204,7 +204,7 @@ def test_add_source_missing_required_fields_returns_400():
 def test_add_source_duplicate_returns_409(monkeypatch):
     from app.source_config import DuplicateSourceError
 
-    def fake_add_news_source(client, token, **kwargs):
+    def fake_add_news_source(**kwargs):
         raise DuplicateSourceError("이미 등록됨")
 
     monkeypatch.setattr(main_module.source_config, "add_news_source", fake_add_news_source)
