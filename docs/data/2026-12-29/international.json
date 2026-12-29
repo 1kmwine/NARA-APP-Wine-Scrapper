@@ -1,0 +1,284 @@
+{
+  "foreign_magazines": [
+    {
+      "source": "Decanter",
+      "title": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixas",
+      "title_ko": "Deiva: Tempos Vega Sicilia unveils new project in Rías Baixas",
+      "summary_ko": "See the winners and runners up...",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Decanter",
+      "title": "DWWA success story: The impact of Balfour’s DWWA Best in Show",
+      "title_ko": "DWWA success story: The impact of Balfour’s DWWA Best in Show",
+      "summary_ko": "With expert insights...",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Decanter",
+      "title": "Decanter Flavours Spain &amp; Portugal",
+      "title_ko": "Decanter Flavours Spain &amp; Portugal",
+      "summary_ko": "Highlights from DFWE London 2026",
+      "url": "https://www.decanter.com/wine-news/",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "title_ko": "Straight Talk Episode 36: Andy Beckstoffer and Wine Spectator’s Top 10 Wines of 2026",
+      "summary_ko": "",
+      "url": "https://www.winespectator.com/articles/straight-talk-podcast-episode-36-andy-beckstoffer-top-10-wines-of-2026",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "Champagne’s Star Power",
+      "title_ko": "Champagne’s Star Power",
+      "summary_ko": "2026 Tasting Report",
+      "url": "https://www.winespectator.com/articles/champagne-sparkling-wine-tasting-report-2026-121526",
+      "date": ""
+    },
+    {
+      "source": "Wine Spectator",
+      "title": "Four Favorite Caviar Recipes For Any Soiree",
+      "title_ko": "Four Favorite Caviar Recipes For Any Soiree",
+      "summary_ko": "Plus, tips on buying caviar, pairing with wine and how to taste it",
+      "url": "https://www.winespectator.com/articles/caviar-recipe-collection-holidays-new-years",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Wine Inventory to Improve Further in 2027",
+      "summary": "American Ag Credit's Chris Bitter discusses the expected improvements in wine inventory levels by the year 2027.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Business",
+      "title": "Is Wine's Hangover Finally Over?",
+      "summary": "Marc Lafleur of Wine Searcher examines whether the wine industry is finally moving past its recent economic downturn.",
+      "url": "https://www.winebusiness.com/",
+      "date": ""
+    },
+    {
+      "source": "Robb Report",
+      "title": "This Superb New Tequila Series Was Aged in Wine, Bourbon, and Mexican Rum Barrels",
+      "summary": "A new exceptional tequila series has been released, featuring unique aging processes in wine, bourbon, and Mexican rum barrels.",
+      "url": "https://www.robbreport.com/",
+      "date": ""
+    },
+    {
+      "source": "Imbibe Magazine",
+      "title": "Toast the New Year With Champagne Cocktails",
+      "summary": "Put an even more celebratory twist on the traditional glass of bubbly with some of our favorite recipes.",
+      "url": "https://imbibemagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Vinography Unboxed: Week of 12/21/26",
+      "summary": "This article presents the weekly unboxing and review of various wine samples delivered to the author's doorstep.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Vinography Images: Expectant Cellar",
+      "summary": "This photo feature captures the vaulted bays of the cellar at Domaine du Vieux Télégraphe waiting to be filled with barrels.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Vinography",
+      "title": "Wine News: What I’m Reading the Week of 12/21/26",
+      "summary": "This weekly news roundup highlights interesting wine-related stories found across the web during the week.",
+      "url": "https://www.vinography.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Red Sparkling Wine—and Yes, it’s a Thing. From Italy. Starting with Lambrusco",
+      "summary": "It is time to drop preconceived notions about Lambrusco and enjoy the much higher quality red sparkling wines coming from Emilia-Romagna.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Wines of…Did You Say Calabria? Food-Friendly and Planet-Friendly Librandi Wines from Southern Italy",
+      "summary": "As a leading producer in Calabria, Librandi Winery focuses on sustainable agriculture and reducing its carbon footprint while producing award-winning food-friendly wines.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Palate Press",
+      "title": "Why You Should Know More About California’s Wente Vineyards",
+      "summary": "With three-quarters of California's famous chardonnay vines originating from their vineyards, the Wente family has been continuously producing wine since 1883.",
+      "url": "https://palatepress.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Robert Parker Wine Advocate Announces New Editor in Chief",
+      "summary": "Matthew Luczy has been appointed as the new Editor in Chief, succeeding William Kelley after nearly 10 years of contributions.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "Old Vines, New Lessons: Rosa Kruger on Climate and the Future of Wine",
+      "summary": "As the guiding force behind the Old Vine Project, Rosa Kruger has fundamentally reshaped how South Africa recognizes and safeguards its viticultural heritage.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine Advocate",
+      "title": "A Mighty Fortress Is Our God: A Tribute to Pierre Trimbach",
+      "summary": "Following the passing of Pierre Trimbach in Alsace, the wine community commemorates his enduring legacy with every glass of Trimbach wine.",
+      "url": "https://winejournal.robertparker.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Vintage Decades: Burgundy 1980s and Rioja 2000s",
+      "summary": "Get to know the 1980s in Burgundy and the 2000s in Rioja with our latest vintage decade summaries.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "GuildSomm",
+      "title": "Italianity: What Makes Italian Wine Italian?",
+      "summary": "In excerpted essays from their new book, Jessica Dupuy and Master of Wine Andrea Lonardi explore what makes Italian wine Italian.",
+      "url": "https://www.guildsomm.com/",
+      "date": ""
+    },
+    {
+      "source": "SevenFifty Daily",
+      "title": "‘The Worst Is Behind Us’: Silicon Valley Bank’s 2026 Wine Industry Report",
+      "summary": "실리콘밸리뱅크의 제25차 연례 보고서에 따르면, 침체되었던 미국 와인 산업에 회복의 첫 징조인 '녹색 싹'이 보이기 시작했습니다.",
+      "url": "https://daily.sevenfifty.com/category/articles/news/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "Ten young winemakers shaping the future of Georgian wine",
+      "summary": "Daria Kholodilina introduces Georgia's top young winemakers who are honoring vinous history while introducing a modern philosophy.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Club Oenologique",
+      "title": "A slow wine revolution in Wales",
+      "summary": "Sophie Thorpe explores the emerging slow wine movement taking place in Wales.",
+      "url": "https://cluboenologique.com/wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "BuzzBallz and MOTH lead 17% surge in cocktail sales as beer and wine decline",
+      "summary": "Strong ready-to-drink cocktail sales are driving growth while traditional beer and wine categories experience a decline.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Beverage Daily",
+      "title": "Why Christmas is becoming the biggest occasion for 0% sparkling wine",
+      "summary": "Christmas has emerged as the key sales season for alcohol-free sparkling wine as shoppers favor festive and celebratory brands.",
+      "url": "https://www.beveragedaily.com/Sectors/Wine/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Republic of Georgia",
+      "summary": "Jamal Rayyis explores the wines and culture of the Republic of Georgia in this November 2024 article.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "A vin miraculeux from Fronton, in France’s Southwest",
+      "summary": "Joshua Greene highlights a miraculous wine from Fronton in France’s Southwest as the Wine of the Week.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "Wine & Spirits Magazine",
+      "title": "The Latest Releases from France’s Southwest",
+      "summary": "Joshua Greene reviews the latest wine releases coming from France’s Southwest region.",
+      "url": "https://www.wineandspiritsmagazine.com/",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Morandé Wine Group unveils new mid-strength cherry rosé-style wine",
+      "summary": "Chilean wine producer Morandé Wine Group has introduced a mid-strength cherry rosé-style wine blending cherry wine with Sauvignon Blanc.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "FoodBev Media",
+      "title": "Maison Pommery and Henkell International end partnership discussions",
+      "summary": "Champagne producer Maison Pommery & Associés has called off its exclusive partnership discussions with sparkling wine group Henkell International.",
+      "url": "https://www.foodbev.com/tags/wine",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Occupancy at Romania’s Tourist Lodgings Fell to 28.7%",
+      "summary": "Romania's tourist lodgings experienced a decline in occupancy rates down to 28.7%.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "Russia Is Expected to End 2026 With 3% to 5% Fewer Dining Outlets",
+      "summary": "Russia is projected to close out the year 2026 with a 3% to 5% reduction in dining establishments.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    },
+    {
+      "source": "Vinetur",
+      "title": "South Korea’s Hospitality Sector Shrinks by 29,000 Establishments Over Five Years",
+      "summary": "South Korea's hospitality industry has contracted significantly with a loss of 29,000 establishments over a five-year period.",
+      "url": "https://www.vinetur.com/mercados/",
+      "date": ""
+    }
+  ],
+  "foreign_stats": [
+    {
+      "source": "OIV",
+      "title": "The Prix OIV are back with a renewed scope",
+      "title_ko": "The Prix OIV are back with a renewed scope",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/prix-oiv-are-back-renewed-scope",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "World Vine and Wine Day 2026",
+      "title_ko": "World Vine and Wine Day 2026",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/world-vine-and-wine-day-2026",
+      "date": ""
+    },
+    {
+      "source": "OIV",
+      "title": "OIV releases 2026 world wine production first estimates",
+      "title_ko": "OIV releases 2026 world wine production first estimates",
+      "summary_ko": "",
+      "url": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+      "date": ""
+    },
+    {
+      "source": "IWSR Insight",
+      "title": "Sparkling wine stands firm amid UK market challenges",
+      "summary": "As overall wine consumption continues to decline in the UK, sparkling wine is holding up better than other segments.",
+      "url": "https://www.theiwsr.com/insight/",
+      "date": ""
+    }
+  ],
+  "domestic_stats": [],
+  "events": [],
+  "downstream_market": []
+}
